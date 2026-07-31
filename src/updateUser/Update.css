@@ -1,0 +1,53 @@
+.updateUser {
+    background-color: rgb(255, 255, 255);
+    width: 25%;
+    margin: 50px auto;
+    padding: 40px;
+    border-radius: 5px;
+    box-shadow: 1px 1px 8px rgba(0, 0, 0, 0.65);
+}
+
+.updateUserForm .inputGroup {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+
+}
+
+.updateUserForm .inputGroup label {
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: black;
+}
+
+.updateUserForm .inputGroup input {
+    margin-bottom: 5px;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    outline: none;
+}
+
+.updateUserForm .inputGroup button {
+    margin-top: 5px;
+    padding: 5px;
+    cursor: pointer;
+
+}
+
+
+
+.updateUser h3 {
+    margin-top: 25px;
+    text-align: center;
+    font-weight: 600;
+    color: rgb(0, 0, 0);
+    text-shadow: 0 2px 2px rgba(0, 0, 0, 0.5);
+
+
+}
+
+.addUser .btn {
+    margin-top: 20px;
+}
